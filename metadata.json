@@ -1,0 +1,6 @@
+{
+  "name": "Premium Music Player",
+  "description": "An exquisite premium music player app with a real-time sound synthesizer engine, responsive light patterns, beautiful theme customizers, sleep timer, equalizer and custom lyric visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
